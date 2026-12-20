@@ -26,7 +26,6 @@ Kho lưu trữ các dự án điện tử, tự động hóa, IoT và robot đi�
 | Dự án | Linh kiện chính | Tính năng |
 | :--- | :--- | :--- |
 | Trạm thời tiết Wi-Fi (Giao Long) | ESP32-S3 N16R8, màn hình TFT cảm ứng SPI 2.8" | Giao diện vuốt tiếng Việt lấy dữ liệu thời tiết qua Wi-Fi |
-|dự báo thời tiết 2.8inch wifi | Esp32, màn TFT 2.8inch | dự báo thời tiết
 
 ---
 
