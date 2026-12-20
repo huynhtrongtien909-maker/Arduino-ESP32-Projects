@@ -1,8 +1,8 @@
 #include <WiFi.h>
 
 // Thay đổi thông tin WiFi của bạn tại đây
-const char* ssid = "Dai Ly Bia Tri Tin";
-const char* password = "tritin909";
+const char* ssid = "Nhập tên wifi của bạn";
+const char* password = "Mật khẩu wifi của bạn";
 
 // Định nghĩa chân LED RGB trên ESP32-S3 (Thường là chân 48 hoặc 38 tùy phiên bản bo mạch)
 #define LED_PIN RGB_BUILTIN 
