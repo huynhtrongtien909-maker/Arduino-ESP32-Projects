@@ -16,11 +16,12 @@ Kho lưu trữ các dự án điện tử, tự động hóa, IoT và robot đi�
 ### 1. Arduino Nano (`Arduino/`)
 | Dự án | Linh kiện chính | Tính năng |
 | :--- | :--- | :--- |
-| Xe RC Bluetooth tránh vật cản | Arduino Nano, L298N, HC-05, HC-SR04 | Điều khiển qua app RoboLink & tự tránh vật cản |
+| Xe RC Bluetooth | Arduino Nano, L298N, HC-05,| Điều khiển qua app RoboLink |
 | Khóa cửa thông minh đa lớp | MFRC-522 RFID, Keypad, SG90, HC-05, LCD, PIR | Mở khóa bằng mật khẩu/thẻ từ & báo về điện thoại |
 | Quạt điều tốc hồng ngoại | HX1838 IR, L298N, quạt 12V | Điều khiển 3 tốc độ bằng remote IR |
 | Quạt tự động theo nhiệt độ | DHT11, Relay, Buzzer | Tự bật quạt & cảnh báo khi vượt 35°C |
 | Chuông cửa cảm ứng | TTP223, OLED SSD1306, SG90 | Chạm mở cửa tự động đóng sau 10 giây |
+|dự báo thời tiết 2.8inch wifi | Esp32, màn TFT 2.8inch | dự báo thời tiết
 
 ### 2. ESP32-S3 (`ESP32/`)
 | Dự án | Linh kiện chính | Tính năng |
