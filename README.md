@@ -1,6 +1,6 @@
-# 🚀 Arduino & ESP32-S3 Projects
+# 🚀 Arduino & ESP32 Projects
 
-Kho lưu trữ các dự án điện tử, tự động hóa, IoT và robot điều khiển DIY sử dụng **Arduino Nano** và **ESP32-S3 N16R8**. Mỗi dự án đi kèm mã nguồn, danh sách linh kiện và sơ đồ đấu nối.
+Kho lưu trữ các dự án điện tử, tự động hóa, IoT và robot điều khiển DIY sử dụng **Arduino Nano** và **ESP32**. Mỗi dự án đi kèm mã nguồn, danh sách linh kiện và sơ đồ đấu nối.
 
 ---
 
