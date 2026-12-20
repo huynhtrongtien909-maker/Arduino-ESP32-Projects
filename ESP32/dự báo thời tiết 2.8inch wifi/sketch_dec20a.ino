@@ -1,7 +1,7 @@
 /*
  * TRẠM THỜI TIẾT WI-FI ESP32-S3 - MÀN 2.8" TPM408-2.8 (CẢM ỨNG XPT2046)
  * Giao diện tối mô phỏng Google Thời tiết - Tiếng Việt
- * Khu vực: Xã Giao Long, Tỉnh Vĩnh Long, Việt Nam (10.3044 N, 106.4190 E)
+ * Khu vực: xã ...... , tỉnh .......(Vĩ độ / Kinh độ)
  *
  * Cấu hình đã xác thực trên phần cứng thật:
  *   - SPI: 16 MHz (ổn định qua breadboard)
@@ -21,12 +21,12 @@
 #include <math.h>
 
 // ===================== CẤU HÌNH WI-FI & VỊ TRÍ =====================
-const char* WIFI_SSID = "Dai Ly Bia Tri Tin";
-const char* WIFI_PASS = "tritin909";
+const char* WIFI_SSID = "Tên wifi của bạn";
+const char* WIFI_PASS = "mật khẩu wifi của bạn";
 
 // Tọa độ Xã Giao Long, Tỉnh Vĩnh Long (Vĩ độ / Kinh độ)
-const float LOC_LAT = 10.3044f;
-const float LOC_LON = 106.4190f;
+const float LOC_LAT = Vĩ độ;
+const float LOC_LON = Kinh độ;
 
 // Chiều ngang 320x240 đã xác thực trên màn TPM408-2.8:
 //   0x40 = hàng 14 chân cắm nằm bên TRÁI
